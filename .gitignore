@@ -1,0 +1,23 @@
+# Maven
+target/
+.metadata/
+
+# Eclipse
+.project
+.factoryPath
+.classpath
+.mvn
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Angular and React
+/node_modules
